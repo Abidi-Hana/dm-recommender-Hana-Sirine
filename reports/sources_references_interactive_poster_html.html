@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sources et Références</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f1ea;
+      color: #0d1b2a;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      border: 8px solid #0d1b2a;
+      border-radius: 25px;
+      padding: 40px;
+      background: #fffdf8;
+      box-shadow: 0 0 25px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 60px;
+      margin-bottom: 30px;
+      color: #0d1b2a;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      background: #0d1b2a;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 12px;
+      margin-top: 35px;
+    }
+
+    .card {
+      background: #f9f6ef;
+      border-left: 6px solid #c89b3c;
+      padding: 20px;
+      margin-top: 15px;
+      border-radius: 12px;
+    }
+
+    ul {
+      line-height: 1.8;
+    }
+
+    a {
+      color: #0056b3;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: #c89b3c;
+    }
+
+    .formula {
+      background: #eef3ff;
+      padding: 12px;
+      border-radius: 10px;
+      font-size: 20px;
+      overflow-x: auto;
+      margin-top: 10px;
+    }
+
+    .footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 18px;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Sources et Références</h1>
+
+  <h2>Dataset utilisé</h2>
+  <div class="card">
+    <ul>
+      <li>
+        <a href="https://grouplens.org/datasets/movielens/latest/" target="_blank">
+          MovieLens Small Dataset - GroupLens
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <h2>Bibliothèques Python</h2>
+
+  <div class="card">
+    <h3>Pandas</h3>
+    <ul>
+      <li>Chargement des données</li>
+      <li>Fusion des fichiers</li>
+      <li>Manipulation des DataFrames</li>
+      <li>
+        Source :
+        <a href="https://pandas.pydata.org/docs/" target="_blank">
+          Documentation Pandas
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Scikit-Learn</h3>
+    <ul>
+      <li>K-Means</li>
+      <li>DBSCAN</li>
+      <li>PCA</li>
+      <li>Silhouette Score</li>
+      <li>Cosine Similarity</li>
+      <li>
+        Source :
+        <a href="https://scikit-learn.org/stable/" target="_blank">
+          Documentation Scikit-Learn
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>NetworkX</h3>
+    <ul>
+      <li>Création du graphe</li>
+      <li>Centralité</li>
+      <li>PageRank</li>
+      <li>Analyse des réseaux</li>
+      <li>
+        Source :
+        <a href="https://networkx.org/documentation/stable/" target="_blank">
+          Documentation NetworkX
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Python-Louvain</h3>
+    <ul>
+      <li>Détection des communautés Louvain</li>
+      <li>
+        Source :
+        <a href="https://github.com/taynaud/python-louvain" target="_blank">
+          Python Louvain GitHub
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Plotly</h3>
+    <ul>
+      <li>Visualisations dynamiques interactives</li>
+      <li>
+        Source :
+        <a href="https://plotly.com/python/" target="_blank">
+          Documentation Plotly
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <h2>Concepts académiques utilisés</h2>
+
+  <div class="card">
+    <h3>K-Means</h3>
+    <p>Méthode de clustering basée sur la minimisation :</p>
+    <div class="formula">
+      J = Σ Σ ||x - μ||²
+    </div>
+    <p>
+      Référence : MacQueen, J. (1967). Some Methods for Classification and Analysis of Multivariate Observations.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>DBSCAN</h3>
+    <p>Algorithme de clustering basé sur la densité.</p>
+    <p>
+      Référence : Ester, M. et al. (1996). A Density-Based Algorithm for Discovering Clusters in Large Spatial Databases with Noise.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>PageRank</h3>
+    <p>Algorithme de classement des nœuds dans un graphe.</p>
+    <div class="formula">
+      PR(A)= (1-d)/N + d Σ PR(Ti)/C(Ti)
+    </div>
+    <p>
+      Référence : Page, L. et al. (1999). The PageRank Citation Ranking: Bringing Order to the Web.
+    </p>
+  </div>
+
+  <div class="footer">
+    Projet de Fouille de Données & Analyse de Graphes — Système de Recommandation de Films
+  </div>
+
+</div>
+
+</body>
+</html>
